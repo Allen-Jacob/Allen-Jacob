@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Salut, moi c'est Jacob
 
-<!--
-**Allen-Jacob/Allen-Jacob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Étudiant en informatique au Québec  
+💻 Intéressé par le développement, Linux, Docker et les infrastructures réseau  
+🏠 Je construis et expérimente avec mon homelab et mes services self-hosted  
+🌐 [jacoballen.ca](https://jacoballen.ca)
 
-Here are some ideas to get you started:
+## 🛠️ Technologies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Swift / SwiftUI
+- Git & GitHub
+- Docker
+- Linux
+- HTML / CSS
+- Networking
+- Home Assistant
+
+## 🚀 En ce moment
+
+- Développement d'une application iOS
+- Personnalisation de Sure Financial
+- Homelab et infrastructure réseau
+- Apprentissage du développement logiciel
+
+## 🔗 Liens
+
+- Website: jacoballen.ca
+- Blog: blog.jacoballen.ca
